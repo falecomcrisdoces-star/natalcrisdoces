@@ -95,9 +95,8 @@ h2 em,h1 em{font-style:normal;color:var(--red)}
 .num{display:inline-block;font-weight:600;color:var(--red);font-size:15px;margin-bottom:6px}
 .curso h3{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
 .curso p{color:var(--mut);margin-bottom:18px}
-.fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.fotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;background:var(--cream2)}
-.fotos img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fotos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;background:var(--cream2)}
 .rec{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
 .rec span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
 .inclui{list-style:none;display:grid;gap:8px}
@@ -339,7 +338,7 @@ footer img{width:90px;margin:0 auto 10px}
 <script>
 {
 /* =================== CONFIGURE AQUI =================== */
-const CHECKOUT_URL = "COLE-AQUI-O-LINK-DO-CHECKOUT"; // link do checkout do combo na Hotmart
+const CHECKOUT_URL = "https://pay.hotmart.com/E104597385G?checkoutMode=10"; // link do checkout do combo na Hotmart
 const PIXEL_ID = "1377585655959737";                 // Pixel Cris Doces - Principal
 const PRODUTO = {nome: "Combo 3 Cursos Cris Doces", id: "combo-3-cursos", valor: 197};
 /* ====================================================== */
