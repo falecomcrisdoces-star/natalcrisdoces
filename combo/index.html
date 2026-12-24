@@ -6,6 +6,7 @@
 <title>Combo 3 Cursos Cris Doces | Bombom, Cookie e Fatias por R$ 197</title>
 <meta name="description" content="Bombom Perfeito, Cookie Perfeito e Fatias que Geram Desejo: 3 cursos da Cris Doces pelo preço de 1. Receitas validadas, acesso vitalício e 7 dias de garantia.">
 <meta property="og:title" content="3 cursos pelo preço de 1 · Cris Doces">
+<meta property="og:image" content="/combo/og.jpg">
 <meta property="og:description" content="Bombom, Cookie e Fatias: produtos validados para começar 2027 vendendo.">
 <link rel="icon" href="/favicon.png">
 <link rel="preload" href="/inter-600.woff" as="font" type="font/woff" crossorigin>
@@ -51,6 +52,11 @@ h2 em,h1 em{font-style:normal;color:var(--red)}
 .flut{position:absolute;width:118px;height:118px;border-radius:22px;object-fit:cover;border:4px solid var(--cream);box-shadow:0 12px 30px rgba(0,0,0,.35);background:var(--cream2)}
 .flut.a{left:0;top:16%;transform:rotate(-8deg)}.flut.b{right:0;top:34%;transform:rotate(7deg)}.flut.c{left:6%;bottom:12%;transform:rotate(5deg)}
 
+.capa{width:min(520px,100%);border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.45);margin-bottom:clamp(28px,5vw,56px)}
+.hero .c{align-items:center}
+.crisbg{display:block;background:#3d2219 url(https://files.greatpages.com.br/arquivos/paginas_editor/453544-78bf4fde07167dde125a6893a4e65e8a.png) 86% 0/auto 100% no-repeat}
+.prof-foto{width:100%;aspect-ratio:4/5;border-radius:28px}
+.chat .top .av{width:38px;height:38px;border-radius:50%;flex:none}
 /* faixa */
 .faixa{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:600}
 .faixa .trk{display:inline-flex;gap:28px;animation:rola 32s linear infinite}
@@ -141,8 +147,7 @@ footer img{width:90px;margin:0 auto 10px}
   .hero .c,.cena-grid,.curso,.curso.inv,.prof-grid{grid-template-columns:1fr}
   .curso.inv .fotos{order:0}
   .hero .txt{padding-bottom:0}
-  .foto-wrap .cris{width:min(330px,82%)}
-  .flut{width:86px;height:86px}
+  .foto-wrap{order:-1}.capa{width:min(400px,100%);margin:0 auto 4px}
   .chat{margin:0 auto}
   .bump{grid-template-columns:1fr;text-align:center}.bump img{margin:0 auto}
   .fixo.on{display:block}
@@ -164,10 +169,7 @@ footer img{width:90px;margin:0 auto 10px}
       <p class="preco-h">Separados: <s>R$ 541</s> · No combo: <b>12x de R$ 20,37</b> ou R$ 197 à vista</p>
     </div>
     <div class="foto-wrap">
-      <img class="cris" data-f="cris" alt="Cris, da Cris Doces" width="420" height="525" fetchpriority="high">
-      <img class="flut a" data-f="b1" alt="" width="118" height="118">
-      <img class="flut b" data-f="k1" alt="" width="118" height="118">
-      <img class="flut c" data-f="f1" alt="" width="118" height="118">
+      <img class="capa" src="/combo/capa.webp" alt="Os 3 cursos: Bombom Perfeito, Cookie Perfeito e Fatias que Geram Desejo" width="1080" height="1080" fetchpriority="high">
     </div>
   </div>
 </header>
@@ -197,7 +199,7 @@ footer img{width:90px;margin:0 auto 10px}
       <p class="lead" style="margin-top:14px">Com os 3 cursos você monta um cardápio completo: bombom, cookie e fatia, com custo, preço e passo a passo de cada um.</p>
     </div>
     <div class="chat" aria-label="Exemplo de conversa com cliente">
-      <div class="top"><img data-f="cris" alt=""><div>Sua confeitaria<small>online</small></div></div>
+      <div class="top"><span class="crisbg av"></span><div>Sua confeitaria<small>online</small></div></div>
       <div class="msg">Oi! Vi os cookies no seu story 😍 Ainda tem o de Ninho com Nutella?<small>09:12</small></div>
       <div class="msg eu">Tem sim! Saem hoje às 16h 🍪<small>09:13</small></div>
       <div class="msg">Quero 6! E me manda o preço da caixa de bombons de morango também 🍓<small>09:14</small></div>
@@ -276,7 +278,7 @@ footer img{width:90px;margin:0 auto 10px}
 
 <section class="prof">
   <div class="c prof-grid">
-    <img data-f="cris" alt="Cris, da Cris Doces" loading="lazy" width="440" height="550">
+    <div class="crisbg prof-foto" role="img" aria-label="Cris, da Cris Doces"></div>
     <div>
       <h2>Quem vai te <em>ensinar</em></h2>
       <p>Eu sou a Cris, da Cris Doces. Também comecei do zero, e hoje vivo de confeitaria: produção, feira, delivery e atendimento.</p>
@@ -345,8 +347,7 @@ const IMG = {
   k: ["a53a0db9b28dedc732394f39ff9e285e.JPEG","11ce58e4398d9cbbc144ab99612eedda.JPEG","30d1230e362abef77ba71238c424171d.JPEG","f093d304d33a191094b0117a100254ab.JPEG","bb81e3e6225be7f93efb1b20391947d3.JPEG","0790b9e3be7c01ab97d140f4d8e4b450.JPEG","40e61ce69056a8198c8f20a5759c1914.JPEG","e07e8cf5574ea23d954e77c0bdf3f758.JPG"].map(f => GP + f),
   f: ["a82655bfe72877409a4b6cee24162b7a.PNG","e74caaf01400c2811d31a349a72fea6b.png","15dd4cee285cc9954892df8ec9653cca.png","829b0e8e0230207bc868f5c458128f5f.jpeg","8611c4f18dcb49d5e35e9600982b0c2b.JPEG","1912bc599f4e450604c4f4e3232d1081.png","a940ffef0afe27a47ceee5a68883ca76.jpeg","2144f5bec71e7423398ba8fd0798ac53.jpeg"].map(f => GP + f)
 };
-const CRIS = ["https://lh3.googleusercontent.com/d/1hiTaqRVccAi4RJVrJGlCEoH_hiei0bx1=w900","https://drive.google.com/thumbnail?id=1hiTaqRVccAi4RJVrJGlCEoH_hiei0bx1&sz=w900"];
-const FOTOS = {cris: CRIS, b1: [IMG.b[0]], k1: [IMG.k[0]], f1: [IMG.f[0]], k2: [IMG.b[3]]};
+const FOTOS = {k2: [IMG.b[3]]};
 
 const setImg = (img, list) => {
   let i = 0; img.referrerPolicy = "no-referrer"; img.decoding = "async";
